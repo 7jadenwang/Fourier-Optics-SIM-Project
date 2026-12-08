@@ -1,0 +1,466 @@
+{
+  "config": {
+    "excitation_um": 0.488,
+    "emission_um": 0.52,
+    "na": 1.4,
+    "magnification": 100.0,
+    "camera_pitch_um": 6.5,
+    "camera_shape": [
+      128,
+      128
+    ],
+    "oversampling": 4,
+    "immersion_index": 1.515,
+    "coverslip_index": 1.515,
+    "specimen_index": 1.515,
+    "coverslip_um": 170.0,
+    "angles_deg": [
+      0.0,
+      60.0,
+      120.0
+    ],
+    "phases_deg": [
+      0.0,
+      120.0,
+      240.0
+    ],
+    "modulation": 0.8,
+    "frequency_fraction": 0.8,
+    "signal_electrons": 1000.0,
+    "background_electrons": 5.0,
+    "read_noise_electrons": 2.0,
+    "seed": 12345,
+    "psf_extent_factor": 1.0
+  },
+  "derived": {
+    "camera_pixel_um": 0.065,
+    "internal_pixel_um": 0.01625,
+    "detection_cutoff_cycles_per_um": 5.384615384615384,
+    "pattern_frequency_cycles_per_um": 4.3076923076923075,
+    "stripe_spacing_um": 0.23214285714285715,
+    "beam_na": 1.051076923076923
+  },
+  "specimen": {
+    "mode": "imported",
+    "path": "/workspace/attachments/df305100-b70a-43b5-b254-cb43c9a3b635/003_nonnegative_2d.tif",
+    "source": "User-uploaded 003.tif; physical sampling unknown",
+    "license": null,
+    "attribution": null,
+    "original_shape": [
+      128,
+      128
+    ],
+    "original_pixel_um": 0.065,
+    "original_fov_um": [
+      8.32,
+      8.32
+    ],
+    "normalization_divisor": 0.9377025961875916,
+    "normalization": "peak once before resampling (zero remains zero)",
+    "output_shape": [
+      512,
+      512
+    ],
+    "output_pixel_um": 0.01625,
+    "transformations": [
+      "bilinear physical-center interpolation; zero extension",
+      "center-aligned crop / zero-pad to requested physical FOV"
+    ],
+    "interpretation": "input image is the assumed specimen, including any pre-existing blur",
+    "trial_preprocessing": {
+      "original_path": "/workspace/attachments/df305100-b70a-43b5-b254-cb43c9a3b635/003.tif",
+      "original_sha256": "a9ec1c7845e5f9019a198e3f1224e202d178696a1e196b6ea744878b1cb28ec3",
+      "original_shape": [
+        128,
+        128,
+        1
+      ],
+      "original_min": -0.000128413230413571,
+      "original_max": 0.9377025961875916,
+      "negative_pixels_clipped": 1,
+      "steps": [
+        "remove trailing singleton channel axis",
+        "clip negative specimen values to zero in separate copy"
+      ],
+      "sampling_status": "ASSUMED 65 nm/input pixel for illustration; not experimentally calibrated"
+    }
+  },
+  "optics": {
+    "backend": "psfmodels.vectorial_psf",
+    "version": "0.3.3",
+    "params": {
+      "NA": 1.4,
+      "ng0": 1.515,
+      "ng": 1.515,
+      "ni0": 1.515,
+      "ni": 1.515,
+      "ns": 1.515,
+      "tg": 170.0,
+      "tg0": 170.0,
+      "sf": 1
+    },
+    "zv_um": 0.0,
+    "pz_um": 0.0,
+    "kernel_shape": [
+      513,
+      513
+    ],
+    "normalization": "discrete intensity unit sum",
+    "boundary": "zero outside specimen; linear convolution",
+    "OTF_convention": "fftshift(fft2(ifftshift(psf))); complex DC = 1",
+    "scalar_reference": "circular-pupil Airy intensity (not used for acquisition)"
+  },
+  "stack_axes": [
+    "angle",
+    "phase",
+    "y",
+    "x"
+  ],
+  "tiff_frame_mapping": [
+    {
+      "frame": 0,
+      "angle_index": 0,
+      "phase_index": 0,
+      "angle_deg": 0.0,
+      "phase_deg": 0.0,
+      "pupil": {
+        "model": "two ideal symmetric s-polarized pupil modes; no finite spot or relay propagation",
+        "angle_deg": 0.0,
+        "phase_deg": 0.0,
+        "pattern_frequency_cycles_per_um": 4.3076923076923075,
+        "beam_na": 1.051076923076923,
+        "beam_angle_rad": 0.7667247154871302,
+        "positions_na": [
+          [
+            1.051076923076923,
+            0.0
+          ],
+          [
+            -1.051076923076923,
+            -0.0
+          ]
+        ],
+        "s_polarization_xyz": [
+          -0.0,
+          1.0,
+          0.0
+        ],
+        "amplitudes": [
+          0.8944271909999159,
+          0.447213595499958
+        ],
+        "analytic_mean_intensity": 1.0
+      }
+    },
+    {
+      "frame": 1,
+      "angle_index": 0,
+      "phase_index": 1,
+      "angle_deg": 0.0,
+      "phase_deg": 120.0,
+      "pupil": {
+        "model": "two ideal symmetric s-polarized pupil modes; no finite spot or relay propagation",
+        "angle_deg": 0.0,
+        "phase_deg": 120.0,
+        "pattern_frequency_cycles_per_um": 4.3076923076923075,
+        "beam_na": 1.051076923076923,
+        "beam_angle_rad": 0.7667247154871302,
+        "positions_na": [
+          [
+            1.051076923076923,
+            0.0
+          ],
+          [
+            -1.051076923076923,
+            -0.0
+          ]
+        ],
+        "s_polarization_xyz": [
+          -0.0,
+          1.0,
+          0.0
+        ],
+        "amplitudes": [
+          0.8944271909999159,
+          0.447213595499958
+        ],
+        "analytic_mean_intensity": 1.0
+      }
+    },
+    {
+      "frame": 2,
+      "angle_index": 0,
+      "phase_index": 2,
+      "angle_deg": 0.0,
+      "phase_deg": 240.0,
+      "pupil": {
+        "model": "two ideal symmetric s-polarized pupil modes; no finite spot or relay propagation",
+        "angle_deg": 0.0,
+        "phase_deg": 240.0,
+        "pattern_frequency_cycles_per_um": 4.3076923076923075,
+        "beam_na": 1.051076923076923,
+        "beam_angle_rad": 0.7667247154871302,
+        "positions_na": [
+          [
+            1.051076923076923,
+            0.0
+          ],
+          [
+            -1.051076923076923,
+            -0.0
+          ]
+        ],
+        "s_polarization_xyz": [
+          -0.0,
+          1.0,
+          0.0
+        ],
+        "amplitudes": [
+          0.8944271909999159,
+          0.447213595499958
+        ],
+        "analytic_mean_intensity": 1.0
+      }
+    },
+    {
+      "frame": 3,
+      "angle_index": 1,
+      "phase_index": 0,
+      "angle_deg": 60.0,
+      "phase_deg": 0.0,
+      "pupil": {
+        "model": "two ideal symmetric s-polarized pupil modes; no finite spot or relay propagation",
+        "angle_deg": 60.0,
+        "phase_deg": 0.0,
+        "pattern_frequency_cycles_per_um": 4.3076923076923075,
+        "beam_na": 1.051076923076923,
+        "beam_angle_rad": 0.7667247154871302,
+        "positions_na": [
+          [
+            0.5255384615384616,
+            0.9102593167161975
+          ],
+          [
+            -0.5255384615384616,
+            -0.9102593167161975
+          ]
+        ],
+        "s_polarization_xyz": [
+          -0.8660254037844386,
+          0.5000000000000001,
+          0.0
+        ],
+        "amplitudes": [
+          0.8944271909999159,
+          0.447213595499958
+        ],
+        "analytic_mean_intensity": 1.0
+      }
+    },
+    {
+      "frame": 4,
+      "angle_index": 1,
+      "phase_index": 1,
+      "angle_deg": 60.0,
+      "phase_deg": 120.0,
+      "pupil": {
+        "model": "two ideal symmetric s-polarized pupil modes; no finite spot or relay propagation",
+        "angle_deg": 60.0,
+        "phase_deg": 120.0,
+        "pattern_frequency_cycles_per_um": 4.3076923076923075,
+        "beam_na": 1.051076923076923,
+        "beam_angle_rad": 0.7667247154871302,
+        "positions_na": [
+          [
+            0.5255384615384616,
+            0.9102593167161975
+          ],
+          [
+            -0.5255384615384616,
+            -0.9102593167161975
+          ]
+        ],
+        "s_polarization_xyz": [
+          -0.8660254037844386,
+          0.5000000000000001,
+          0.0
+        ],
+        "amplitudes": [
+          0.8944271909999159,
+          0.447213595499958
+        ],
+        "analytic_mean_intensity": 1.0
+      }
+    },
+    {
+      "frame": 5,
+      "angle_index": 1,
+      "phase_index": 2,
+      "angle_deg": 60.0,
+      "phase_deg": 240.0,
+      "pupil": {
+        "model": "two ideal symmetric s-polarized pupil modes; no finite spot or relay propagation",
+        "angle_deg": 60.0,
+        "phase_deg": 240.0,
+        "pattern_frequency_cycles_per_um": 4.3076923076923075,
+        "beam_na": 1.051076923076923,
+        "beam_angle_rad": 0.7667247154871302,
+        "positions_na": [
+          [
+            0.5255384615384616,
+            0.9102593167161975
+          ],
+          [
+            -0.5255384615384616,
+            -0.9102593167161975
+          ]
+        ],
+        "s_polarization_xyz": [
+          -0.8660254037844386,
+          0.5000000000000001,
+          0.0
+        ],
+        "amplitudes": [
+          0.8944271909999159,
+          0.447213595499958
+        ],
+        "analytic_mean_intensity": 1.0
+      }
+    },
+    {
+      "frame": 6,
+      "angle_index": 2,
+      "phase_index": 0,
+      "angle_deg": 120.0,
+      "phase_deg": 0.0,
+      "pupil": {
+        "model": "two ideal symmetric s-polarized pupil modes; no finite spot or relay propagation",
+        "angle_deg": 120.0,
+        "phase_deg": 0.0,
+        "pattern_frequency_cycles_per_um": 4.3076923076923075,
+        "beam_na": 1.051076923076923,
+        "beam_angle_rad": 0.7667247154871302,
+        "positions_na": [
+          [
+            -0.5255384615384613,
+            0.9102593167161976
+          ],
+          [
+            0.5255384615384613,
+            -0.9102593167161976
+          ]
+        ],
+        "s_polarization_xyz": [
+          -0.8660254037844387,
+          -0.4999999999999998,
+          0.0
+        ],
+        "amplitudes": [
+          0.8944271909999159,
+          0.447213595499958
+        ],
+        "analytic_mean_intensity": 1.0
+      }
+    },
+    {
+      "frame": 7,
+      "angle_index": 2,
+      "phase_index": 1,
+      "angle_deg": 120.0,
+      "phase_deg": 120.0,
+      "pupil": {
+        "model": "two ideal symmetric s-polarized pupil modes; no finite spot or relay propagation",
+        "angle_deg": 120.0,
+        "phase_deg": 120.0,
+        "pattern_frequency_cycles_per_um": 4.3076923076923075,
+        "beam_na": 1.051076923076923,
+        "beam_angle_rad": 0.7667247154871302,
+        "positions_na": [
+          [
+            -0.5255384615384613,
+            0.9102593167161976
+          ],
+          [
+            0.5255384615384613,
+            -0.9102593167161976
+          ]
+        ],
+        "s_polarization_xyz": [
+          -0.8660254037844387,
+          -0.4999999999999998,
+          0.0
+        ],
+        "amplitudes": [
+          0.8944271909999159,
+          0.447213595499958
+        ],
+        "analytic_mean_intensity": 1.0
+      }
+    },
+    {
+      "frame": 8,
+      "angle_index": 2,
+      "phase_index": 2,
+      "angle_deg": 120.0,
+      "phase_deg": 240.0,
+      "pupil": {
+        "model": "two ideal symmetric s-polarized pupil modes; no finite spot or relay propagation",
+        "angle_deg": 120.0,
+        "phase_deg": 240.0,
+        "pattern_frequency_cycles_per_um": 4.3076923076923075,
+        "beam_na": 1.051076923076923,
+        "beam_angle_rad": 0.7667247154871302,
+        "positions_na": [
+          [
+            -0.5255384615384613,
+            0.9102593167161976
+          ],
+          [
+            0.5255384615384613,
+            -0.9102593167161976
+          ]
+        ],
+        "s_polarization_xyz": [
+          -0.8660254037844387,
+          -0.4999999999999998,
+          0.0
+        ],
+        "amplitudes": [
+          0.8944271909999159,
+          0.447213595499958
+        ],
+        "analytic_mean_intensity": 1.0
+      }
+    }
+  ],
+  "units": {
+    "length": "\u00b5m",
+    "frequency": "cycles/\u00b5m",
+    "camera": "detected electrons",
+    "specimen": "relative density",
+    "field": "relative s-polarized electric amplitude"
+  },
+  "seed": 12345,
+  "exposure": "Each SIM frame equals one widefield exposure; nine SIM frames use 9\u00d7 total exposure.",
+  "field_storage": "Two complex s-basis beam components for first angle/phase; vector = component \u00d7 metadata polarization. All intensities stored.",
+  "boundary": "zero extension outside finite field; edge signal loss is physical in this model",
+  "assumptions": "thin stationary linear fluorescence; in focus; ideal objective; no reconstruction or relay propagation",
+  "simulation_seconds": 0.5480210080000916,
+  "calibration_status": "ILLUSTRATIVE: input sampling assumed at 65 nm/pixel, not present in original TIFF",
+  "software": {
+    "numpy": "1.26.4",
+    "scipy": "1.17.1",
+    "matplotlib": "3.11.2",
+    "tifffile": "2026.3.3",
+    "Pillow": "13.0.0",
+    "psfmodels": "0.3.3",
+    "sim-forward": "0.1.0"
+  },
+  "python": "3.11.18",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "created_utc": "2026-12-08T20:55:48.076088+00:00",
+  "export_seconds": 9.566176145999975,
+  "elapsed_simulation_and_export_seconds": 10.11419915700003,
+  "process_peak_rss_mib": 290.984375,
+  "display": "Linear shared scales where compared; PSF cross-sections peak-normalized for display; frequency power log10(1+power). Scientific arrays unchanged."
+}
