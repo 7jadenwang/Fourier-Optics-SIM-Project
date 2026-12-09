@@ -1,7 +1,9 @@
 """Edit the settings below, or use CLI overrides. Run: uv run RUNME.py."""
 from argparse import ArgumentParser
 from dataclasses import replace
-from sim_forward import SimulationConfig, Grid, synthetic, imported, simulate
+from sim_forward import SimulationConfig, Grid, synthetic, imported, simulate 
+# synthetic used to generate specimen (or you can input any images you want) Check next block here.
+#simulate used to calculate the microspcpy images.
 from sim_forward.export import export_run
 
 # All physical lengths in µm; directions specify the wavevector, not stripes.
