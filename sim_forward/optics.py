@@ -10,10 +10,10 @@ import psfmodels
 @dataclass(frozen=True)
 class OpticalResponse:
     psf: np.ndarray
-    otf: np.ndarray
+    otf: np.ndarray # how strongly the microscope transmits each spatial frequency.
     scalar_psf: np.ndarray
     frequencies: np.ndarray
-    pixel_um: float
+    pixel_um: float #	Internal sampling distance in µm
     metadata: dict
 
 
