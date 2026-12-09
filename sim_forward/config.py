@@ -6,21 +6,33 @@ import numpy as np
 
 @dataclass(frozen=True)
 class SimulationConfig:
-    excitation_um: float = 0.488
-    emission_um: float = 0.520
+    excitation_um: float = 0.488 # connects the illumination pattern’s spatial frequency to the required beam angles.
+    emission_um: float = 0.520 # determines the detection blur together with the objective’s numerical aperture.
     na: float = 1.40
+    
+    ## Block 1: Camera settings block.
     magnification: float = 100.0
     camera_pitch_um: float = 6.5
     camera_shape: tuple[int, int] = (256, 256)
     oversampling: int = 4
-    immersion_index: float = 1.515
+    
+    ## Block 2: Refractive indices and coverslip thickness
+    ## Values are input for the PSF model
+    immersion_index: float = 1.515 #Medium between the objective and coverslip
     coverslip_index: float = 1.515
     specimen_index: float = 1.515
     coverslip_um: float = 170.0
+    
     angles_deg: tuple[float, ...] = (0.0, 60.0, 120.0)
     phases_deg: tuple[float, ...] = (0.0, 120.0, 240.0)
+
+    ## Block 3: Illumination settings
+    ## For each illumination I = 1+m * cos(2*pi*f(x*cos+y*sin)+phase)
     modulation: float = 0.8
     frequency_fraction: float = 0.8
+
+    ## Signal, background, and read noise
+    ## N_measured = Poisson (N_signal+N_background)+ Gaussian(0,N_read**2)
     signal_electrons: float = 1000.0
     background_electrons: float = 5.0
     read_noise_electrons: float = 2.0
