@@ -106,7 +106,7 @@ See [validation results](docs/VALIDATION.md) and the [implementation checklist](
 No external biological dataset is automatically downloaded. The user-supplied `003.tif` trial and its outputs are bundled separately under `examples/003`; their provenance and assumed sampling are documented there. Check licenses, channel/plane selection, and physical sampling before supplying experimental images. No figure from the literature has been reproduced. Relevant references:
 
 - [psfmodels](https://github.com/tlambert03/psfmodels), vectorial implementation based on Aguet et al., *Optics Express* 17(8), 6829–6848 (2009).
-- [BioSR dataset](https://doi.org/10.6084/m9.figshare.13264793.v9) and [associated publication](https://doi.org/10.1038/s41592-020-01048-5); cited for possible future user-supplied specimens, not validated/bundled input.
+- [BioSR dataset] https://github.com/DeepTrackAI/biosr_dataset/tree/main (https://doi.org/10.6084/m9.figshare.13264793.v9) and [associated publication](https://doi.org/10.1038/s41592-020-01048-5); cited for possible future user-supplied specimens, not validated/bundled input.
 - [User's visual reference](https://arxiv.org/pdf/1602.06904), not used for experimental specifications or a claimed reproduction.
 
 The supplied [design document](docs/SIM_FORWARD_MODEL_PLAN.md) is retained verbatim as project context. Its historical handoff/approval statements are not independent authorizations for external actions.
